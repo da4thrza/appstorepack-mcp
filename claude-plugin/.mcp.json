@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "appstorepack": {
+      "type": "http",
+      "url": "https://www.appstorepack.com/api/mcp"
+    }
+  }
+}

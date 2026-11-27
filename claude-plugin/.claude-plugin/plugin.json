@@ -1,0 +1,20 @@
+{
+  "name": "appstorepack",
+  "displayName": "AppStorePack",
+  "version": "1.1.0",
+  "description": "Create App Store screenshots, app icons and App Store copy for iOS apps, then export the bundle or push it to App Store Connect.",
+  "author": {
+    "name": "Hecano LLC",
+    "email": "support@appstorepack.com",
+    "url": "https://www.appstorepack.com"
+  },
+  "homepage": "https://www.appstorepack.com",
+  "repository": "https://github.com/da4thrza/appstorepack-mcp",
+  "license": "MIT",
+  "keywords": ["app store", "screenshots", "app icon", "aso", "ios", "app store connect", "marketing"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.appstorepack.com/support",
+  "supportUrl": "https://www.appstorepack.com/support",
+  "privacyPolicyUrl": "https://www.appstorepack.com/privacy",
+  "termsOfServiceUrl": "https://www.appstorepack.com/terms"
+}
