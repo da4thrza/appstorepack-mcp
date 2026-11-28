@@ -58,7 +58,7 @@ claude mcp add --transport http appstorepack https://www.appstorepack.com/api/mc
 
 ## Pricing
 
-Designing screenshots, icons and copy is free, and so is one added language, which you can use in any of your projects. Exporting the full-resolution bundle, pushing to App Store Connect and adding more languages need an AppStorePack subscription ($19/month or $69/year). See https://www.appstorepack.com/pricing.
+Designing screenshots, icons and copy is free, and so is one added language, which you can use in any of your projects. Exporting the full-resolution bundle, pushing to App Store Connect and adding more languages need an AppStorePack subscription ($19/month or $69/year), which covers up to 10 apps: an app counts once it's exported or pushed, from your assistant or the website, and exporting or pushing it again is always included. See https://www.appstorepack.com/pricing.
 
 ## Tools
 
@@ -72,7 +72,7 @@ Designing screenshots, icons and copy is free, and so is one added language, whi
 | `create_project` | Create a new AppStorePack project for an app (one project per app). |
 | `update_project` | Change a project's name, category, pitch, iPad support, iPhone Duo support or locale. Turning on iPad or iPhone Duo adds that device's screenshot sets. |
 | `get_project` | Full details for one project: app name, category, pitch, locale, whether it supports iPad / iPhone Duo and has an icon, the App Store copy fields (title, subtitle, keywords, promoText, description) with any rule violations, and the screenshot design (template, devices with their panel counts, and whether it's ready to export). *(read-only)* |
-| `get_account` | Which AppStorePack account the app is connected to (email partly hidden) and what its plan includes; for a free account, a link to the plans page. *(read-only)* |
+| `get_account` | Which AppStorePack account the app is connected to (email partly hidden) and what its plan includes, with how many of its apps are used; for a free account, or one whose apps are all used, a link to the plans page. *(read-only)* |
 
 ### Screenshot design
 
