@@ -31,10 +31,10 @@ Under the hood:
 - **48 designed screenshot templates** for iPhone 6.9", iPad 13" and the iPhone Duo displays, rendered at Apple's exact sizes.
 - **Per-device fine-tuning:** adjust a panel's device placement, caption and background on one device or all of them; every change is checked (caption inside the panel and clear of the device, readable on its background) before it's saved.
 - **Captions and store copy validated against Apple's rules** (character limits, keyword formatting) before they're saved.
-- **Languages:** add any of the App Store's languages to a project. Your assistant translates the App Store copy in every language, and the screenshot captions in most ([which ones](https://www.appstorepack.com/support#languages)); each translation is checked against the same limits, and each caption is measured in its box, before it's saved. A change to your main language reports which translations it left out of date, and none is updated without your say. For now, an export from your assistant and a push cover the project's main language; the AppStorePack web app exports every language.
+- **Languages:** add any of the App Store's languages to a project. Your assistant translates the App Store copy in every language, and the screenshot captions in most ([which ones](https://www.appstorepack.com/support#languages)); each translation is checked against the same limits, and each caption is measured in its box, before it's saved. A change to your main language reports which translations it left out of date, and none is updated without your say. A push to App Store Connect covers every language in your project, one after another. For now, an export from your assistant has your main language only; the AppStorePack web app exports every language.
 - **Uploads that bypass the chat:** in Claude Desktop / claude.ai, a drop zone appears in the conversation for screenshots and your logo; agents with a shell get one-time `curl` upload URLs.
 - **App icon from your logo:** composed into the opaque 1024×1024 master Apple requires.
-- **Export** a ready-to-upload zip, or **push** name, subtitle, keywords, promotional text, description and screenshots to App Store Connect (with your own App Store Connect API key).
+- **Export** a ready-to-upload zip, or **push** name, subtitle, keywords, promotional text, description, screenshots and any header and search images to App Store Connect (with your own App Store Connect API key).
 
 ## Connect
 
@@ -94,7 +94,7 @@ Designing screenshots, icons and copy is free, and so is one added language, whi
 | Tool | What it does |
 |---|---|
 | `preview_creative_assets` | Render the project's App Store creative assets — the landscape product page header and search results images shown on iOS 27+ — as a 16:9 Universal asset plus dedicated 21:9 header and 3:2 search versions, with Apple's safe area marked. *(read-only)* |
-| `set_creative_assets` | Set the headline (caption) and layout of the creative assets — subtitle, icon, devices, tilt, which panel's look — checked against Apple's content rules; the first call adds them to the export bundle. |
+| `set_creative_assets` | Set the headline (caption) and layout of the creative assets — subtitle, icon, devices, tilt, which panel's look — checked against Apple's content rules; the first call adds them to the export bundle and to a push. |
 
 ### Screenshots & icon upload
 

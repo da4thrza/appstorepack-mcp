@@ -9,9 +9,10 @@ or push them to your app in App Store Connect.
 Claude can also add other App Store languages to a project and translate them:
 the App Store copy in every language, and the screenshot captions in most
 ([which ones](https://www.appstorepack.com/support#languages)). Each
-translation is checked against the same limits before it's saved. For now, an
-export from Claude and a push cover the project's main language; the
-AppStorePack web app exports every language.
+translation is checked against the same limits before it's saved. A push to
+App Store Connect covers every language in the project. For now, an export
+from Claude has the project's main language only; the AppStorePack web app
+exports every language.
 
 This plugin connects Claude to AppStorePack's MCP server and adds three skills
 that walk Claude through the work.
@@ -22,7 +23,7 @@ that walk Claude through the work.
 |---|---|
 | `skills/app-store-listing` | The whole workflow: project, screenshot template, screenshots and logo, captions, icon, App Store copy, other languages, then export or App Store Connect. |
 | `skills/app-store-copy` | Writes or improves the App Store copy within Apple's limits, in the project's main language or an added one. |
-| `skills/app-store-connect-push` | Pushes the text and screenshots to App Store Connect, after showing exactly what will change and getting your OK. |
+| `skills/app-store-connect-push` | Pushes the text, the screenshots, and any product page header and search results images to App Store Connect, after showing exactly what will change and getting your OK. |
 | `.mcp.json` | Connects to AppStorePack's remote MCP server at `https://www.appstorepack.com/api/mcp`. |
 
 The plugin contains no scripts, hooks or local servers.

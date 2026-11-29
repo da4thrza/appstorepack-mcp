@@ -1,6 +1,6 @@
 ---
 name: app-store-connect-push
-description: Push an AppStorePack project's App Store text and screenshots to the user's app in App Store Connect, after showing exactly what will change and getting an explicit yes. Use when the user wants their listing uploaded to or updated in App Store Connect.
+description: Push an AppStorePack project's App Store text, screenshots, and header and search images to the user's app in App Store Connect, after showing exactly what will change and getting an explicit yes. Use when the user wants their listing uploaded to or updated in App Store Connect.
 ---
 
 # Push a listing to App Store Connect
@@ -33,7 +33,9 @@ the user asks you to skip that step. Otherwise, follow the user's instructions.
 5. Report what was done, language by language where the plan had languages. A
    language that changed since its plan isn't pushed: plan it again. Languages
    listed as not sent can go in another call. If `asc_push` returns
-   `pushed: false` with what to tell the user, pass it on; nothing was changed.
+   `pushed: false`, pass on what it says. Don't tell the user that nothing
+   changed unless it says so: a language that failed part-way may have changed
+   some of the listing, so plan again to see where it stands.
 
 AppStorePack never submits the app for review. Tell the user that they submit
 it in App Store Connect when they're ready.
