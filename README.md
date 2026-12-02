@@ -148,4 +148,4 @@ support@appstorepack.com
 
 ---
 
-This repository holds the public listing for the AppStorePack MCP server (this description and a copy of its registry entry) and, in `claude-plugin/`, the AppStorePack plugin for Claude: the connection to the server and three skills. The service itself is closed source. AppStorePack is not affiliated with Apple; App Store is a trademark of Apple Inc.
+This repository holds the public listing for the AppStorePack MCP server (this description and a copy of its registry entry) and, in `claude-plugin/`, the AppStorePack plugin for Claude: the connection to the server and four skills. The service itself is closed source. AppStorePack is not affiliated with Apple; App Store is a trademark of Apple Inc.

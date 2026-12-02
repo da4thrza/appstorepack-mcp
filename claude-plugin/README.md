@@ -14,8 +14,10 @@ App Store Connect covers every language in the project. For now, an export
 from Claude has the project's main language only; the AppStorePack web app
 exports every language.
 
-This plugin connects Claude to AppStorePack's MCP server and adds three skills
-that walk Claude through the work.
+This plugin connects Claude to AppStorePack's MCP server and adds four skills
+that walk Claude through the work. In Claude Code on a Mac with Xcode, Claude
+can also start from your app itself: run it in the iOS Simulator, take the
+screenshots, and make, translate and push the whole listing.
 
 ## What's in the plugin
 
@@ -24,6 +26,7 @@ that walk Claude through the work.
 | `skills/app-store-listing` | The whole workflow: project, screenshot template, screenshots and logo, captions, icon, App Store copy, other languages, then export or App Store Connect. |
 | `skills/app-store-copy` | Writes or improves the App Store copy within Apple's limits, in the project's main language or an added one. |
 | `skills/app-store-connect-push` | Pushes the text, the screenshots, and any product page header and search results images to App Store Connect, after showing exactly what will change and getting your OK. |
+| `skills/ios-store-listing` | From your iOS app's Xcode project on a Mac: runs the app in the iOS Simulator, picks the six best screenshots, makes the whole listing, translates the App Store copy into every App Store language and the screenshot captions into most, and pushes it to App Store Connect after you approve the plan. For Claude Code, with Xcode. |
 | `.mcp.json` | Connects to AppStorePack's remote MCP server at `https://www.appstorepack.com/api/mcp`. |
 
 The plugin contains no scripts, hooks or local servers.
@@ -43,8 +46,16 @@ on your [Account page](https://www.appstorepack.com/account).
   receive the rest of your conversation.
 - **Your screenshots and logo** go straight to AppStorePack over HTTPS, through
   an upload panel in the chat. In Claude Code, Claude uploads the files you
-  point it to with `curl`, to an upload link that works for one file for 15
-  minutes.
+  point it to, or the screenshots it takes, with `curl`, to an upload link that
+  works for one file for 15 minutes.
+- **On your Mac, with the iOS listing skill:** Claude builds your app with
+  `xcodebuild` and runs it in the iOS Simulator with `xcrun simctl`. It sets
+  the simulator's status bar and appearance for the screenshots and puts them
+  back afterwards, and saves the screenshots in a folder outside your project.
+  To reach a screen, it may ask to add demo data or a temporary UI test to
+  your project (run with `xcodebuild test`), and takes them out afterwards.
+  AppStorePack receives the screenshots and icon Claude uploads and the text
+  it saves, not your code.
 - **To Apple, only when you ask:** if you add an App Store Connect API key on
   your Account page, AppStorePack uses it to list your apps, plan a push and
   push your listing. You see exactly what will change before anything is

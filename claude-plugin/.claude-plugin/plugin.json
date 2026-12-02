@@ -1,7 +1,7 @@
 {
   "name": "appstorepack",
   "displayName": "AppStorePack",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Create App Store screenshots, app icons and App Store copy for iOS apps, then export the bundle or push it to App Store Connect.",
   "author": {
     "name": "Hecano LLC",
